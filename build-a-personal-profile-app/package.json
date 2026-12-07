@@ -1,0 +1,17 @@
+
+{
+  "name": "personal-profile-app",
+  "version": "1.0.0",
+  "description": "Personal Profile App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["node", "express", "api"],
+  "author": "Ahmad",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

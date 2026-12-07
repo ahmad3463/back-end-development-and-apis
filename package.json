@@ -4,7 +4,8 @@
     "@babel/generator": "7.29.7",
     "@babel/parser": "7.29.7",
     "@freecodecamp/freecodecamp-os": "3.5.4",
-    "babeliser": "0.6.0"
+    "babeliser": "0.6.0",
+    "express": "^5.3.0"
   },
   "description": "This curriculum teaches you how to build back end applications and APIs using Node.js and Express. You will work through guided lessons that introduce new concepts step by step, then apply what you have learnt in independent practice projects.",
   "keywords": [],
@@ -25,7 +26,6 @@
   "directories": {
     "test": "test"
   },
-  "devDependencies": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/freeCodeCamp/back-end-development-and-apis.git"
