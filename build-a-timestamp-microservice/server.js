@@ -1,3 +1,4 @@
+
 import express from "express";
 import cors from "cors";
 
@@ -11,9 +12,35 @@ app.get("/", (_req, res) => {
   res.sendFile(import.meta.dirname + "/views/index.html");
 });
 
-// Do not change code above this line
 
-// Do not change code below this line
+
+
+function timestampHandler(req, res) {
+  const input = req.params.date;
+  let date;
+
+  if (input === undefined) {
+    date = new Date();
+  } else if (/^\d+$/.test(input)) {
+    date = new Date(Number(input));
+  } else {
+    date = new Date(input);
+  }
+
+  if (isNaN(date.getTime())) {
+    return res.json({ error: "Invalid Date" });
+  }
+
+  res.json({
+    unix: date.getTime(),
+    utc: date.toUTCString()
+  });
+}
+
+app.get("/api", timestampHandler);
+app.get("/api/:date", timestampHandler);
+
+
 
 const PORT = 8000;
 const listener = app.listen(PORT, function () {
