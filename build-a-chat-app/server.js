@@ -61,5 +61,5 @@ wss.on("connection", (socket, req) => {
 
 // Start server
 server.listen(PORT, () => {
-  console.log("Chat server running at http://localhost:3001");
+  console.log("Chat servers running at http://localhost:3001");
 });
